@@ -22,8 +22,11 @@ For this specific photo, 0.3% of the light times came out negative (and then set
 
 ## How to run it
 
+```
 pip install numpy pillow matplotlib
 python main.py
+
+```
 
 
 ## Limitations
