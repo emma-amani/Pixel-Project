@@ -3,7 +3,7 @@ from PIL import Image
 import matplotlib.pyplot as plt
 
 # load the photo and turn it into dye amounts
-img = Image.open("images/test.png")
+img = Image.open("Images/test.png")
 img = img.convert("RGB")
 CMY = 1 - np.array(img) / 255
 dye = 0.75 * CMY + 0.1
