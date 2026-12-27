@@ -32,7 +32,7 @@ python main.py
 3) Sunlight: it contains UV and visible light, so wearing the shirt outside could fade or darken the design.
 
 ## What's next
-I want to try real dyes to get a better estiamte for quantites like dye strength and the fade speeds. 
+I want to try real dyes to get a better estimate for quantites like dye strength and the fade speeds. 
 
 ## Credit
 Inspired by [PhotoChromeleon](https://groups.csail.mit.edu/hcie/files/research-projects/photochromeleon/2019-uist-photochromeleon-paper.pdf) (Jin et al., UIST 2019), MIT CSAIL.
