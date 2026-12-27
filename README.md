@@ -27,12 +27,12 @@ python main.py
 
 
 ## Limitations
-1) Place holder numbers: the fabric color, the dye strength and the fade speeds (`K`) are estimates, because I haven't tested real dye yet.
+1) Placeholder numbers: the fabric color, the dye strength and the fade speeds (`K`) are estimates, because I haven't tested real dye yet.
 2) Some colors are hard to make: each light fades more than one dye, so vivid colors like strong purples can come out paler than planned.
 3) Sunlight: it contains UV and visible light, so wearing the shirt outside could fade or darken the design.
 
 ## What's next
-I want to try real dyes to get a better estiamte for quanties like dye strength and the fade speeds. 
+I want to try real dyes to get a better estiamte for quantites like dye strength and the fade speeds. 
 
 ## Credit
 Inspired by [PhotoChromeleon](https://groups.csail.mit.edu/hcie/files/research-projects/photochromeleon/2019-uist-photochromeleon-paper.pdf) (Jin et al., UIST 2019), MIT CSAIL.
