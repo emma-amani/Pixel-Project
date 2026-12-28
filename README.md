@@ -14,18 +14,30 @@ UV light first turns on all of the dyes, which makes the fabric dark. Then red, 
    - `red_light.png`, `green_light.png`, `blue_light.png`: maps of where each light shines longest (brighter = longer)
    - `exposure_times.npy`: the exact seconds for every pixel (created when you run the code)
    - `comparison.png`: the original, the goal and the result side by side
+   - `projection.gif`: the light the projector would shine, sped up
+   - `shirt_fade.gif`: how the shirt would change under that light, sped up
 
 ## Results
 ![Original, shirt goal and result](outputs/comparison.png)
 
 For this specific photo, 0.3% of the light times came out negative (and then set to 0 because light can't shine for a negative time), the longest exposure time was roughly 265 seconds and the average error was virtually 0(1.22e-05). 
 
+### Animations
+![Shirt changing color](outputs/shirt_projection.gif)
+
+The shirt goes from dark to the colors of the selected image, modeling what a person would see (sped up).
+
+![Projector light](outputs/projection.gif)
+
+The projector shines on the whole shirt at once, but each spot needs a different amount of light. So each pixel's red, green and blue light turns off at the right moment, until everything is black.
+
 ## How to run it
 
 ```
 pip install numpy pillow matplotlib
 python main.py
-
+python projector.py
+python shirt_fade.py
 ```
 
 
